@@ -2,6 +2,7 @@
 "aqua:aws/aws-cli" = "latest"
 "core:go" = "latest"
 "core:node" = "lts"
+"core:rust" = "stable"
 "github:anomalyco/opencode" = "2"
 "github:artempyanykh/marksman" = "latest"
 "github:astral-sh/uv" = "latest"
