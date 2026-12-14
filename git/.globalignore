@@ -1,5 +1,6 @@
 # Local files
 .env.testing
+mise.local.toml
 
 # Editors and IDEs
 .idea/

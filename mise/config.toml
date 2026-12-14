@@ -29,3 +29,5 @@
 "npm:intelephense" = "latest"
 "npm:typescript" = "latest"
 "npm:yaml-language-server" = "latest"
+"github:cloudflare/cloudflared" = { version = "latest", asset_pattern = "cloudflared-linux-amd64", bin = "cloudflared" }
+k6 = "2.4.0"
